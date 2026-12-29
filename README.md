@@ -21,7 +21,7 @@ To install a specific version, use the `quarkdown-version` input:
 steps:
   - uses: quarkdown-labs/setup-quarkdown@v1
     with:
-      quarkdown-version: '1.12.0'
+      quarkdown-version: '2.6.0'
 ```
 
 Use `devbuild` to use the latest Quarkdown build from the main branch instead (potentially unstable).
